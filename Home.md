@@ -13,13 +13,6 @@
 <html>
 <body>
 <!--StartFragment--><html><head></head><body>
-Environment | Purpose | Key Activities
--- | -- | --
-Requirement Phase | Requirement gathering from BSPHCL | Review functional needs, document scope, and prepare SRS
-Development (Test) | Initial development environment | Implement modules, dashboards, and APIs based on requirements
-UAT (User Acceptance Testing) | Client review & feedback | Deploy to UAT, capture observations, iterate for improvements
-Production | Final deployment | Go-live after UAT sign-off
-
 </body></html><!--EndFragment-->
 </body>
 </html>
