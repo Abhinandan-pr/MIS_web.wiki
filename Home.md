@@ -10,8 +10,19 @@
 <hr data-start="857" data-end="860">
 <h2 data-start="862" data-end="900">🚀 Project Lifecycle &amp; Environments</h2>
 <div class="_tableContainer_1rjym_1"><div tabindex="-1" class="_tableWrapper_1rjym_13 group flex w-fit flex-col-reverse">
+<html>
+<body>
+<!--StartFragment--><html><head></head><body>
 Environment | Purpose | Key Activities
 -- | -- | --
+Requirement Phase | Requirement gathering from BSPHCL | Review functional needs, document scope, and prepare SRS
+Development (Test) | Initial development environment | Implement modules, dashboards, and APIs based on requirements
+UAT (User Acceptance Testing) | Client review & feedback | Deploy to UAT, capture observations, iterate for improvements
+Production | Final deployment | Go-live after UAT sign-off
+
+</body></html><!--EndFragment-->
+</body>
+</html>
 Requirement Phase | Requirement gathering from BSPHCL | Review functional needs, document scope, and prepare SRS
 Development (Test) | Initial development environment | Implement modules, dashboards, and APIs based on requirements
 UAT (User Acceptance Testing) | Client review & feedback | Deploy to UAT, capture observations, iterate for improvements
